@@ -1,0 +1,6 @@
+id=touchboost.optimizer
+name=TouchBoost Optimizer (Battery Friendly)
+version=1.0
+versionCode=1
+author=Ian7672
+description=Battery-friendly tweak to improve touch response while minimizing power drain.
