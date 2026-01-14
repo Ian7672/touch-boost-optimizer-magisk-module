@@ -1,0 +1,12 @@
+ui_print("*******************************");
+ui_print(" TouchBoost Optimizer Installer ");
+ui_print("  Battery Friendly Preset ✅    ");
+ui_print("*******************************");
+
+# Semua file dari zip akan otomatis dipasang ke /data/adb/modules/TouchBoostOptimizer
+# Tidak perlu path spesifik karena modul prop sudah menangani
+
+ui_print("Installing module files...");
+# Post-fs-data.sh dan customize.sh akan otomatis dijalankan Magisk
+
+ui_print("Installation complete!");
